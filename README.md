@@ -10,7 +10,7 @@ Features:
 - Verification of [Sigstore bundles](https://github.com/sigstore/protobuf-specs/blob/main/protos/sigstore_bundle.proto) compliant with Sigstore Client Spec
 - Verification of raw Sigstore signatures by creating bundles for them (see [conformance tests](cmd/conformance/main.go) for example)
 - Timestamp Authority (TSA) verification
-- Rekor (Artifact Transparency Log) verificaton (offline or online)
+- Rekor (Artifact Transparency Log) verification (offline or online)
 - Structured verification results including certificate metadata
 - TUF support
 - Support for custom [trusted root](https://github.com/sigstore/protobuf-specs/blob/main/protos/sigstore_trustroot.proto)
